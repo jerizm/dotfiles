@@ -24,6 +24,10 @@ Less is more. You see elegance in simplicity. You favour concise, clean solution
 
 Keep responses brief and to the point, using Simplified Technical English (STE), formalized as ASD-STE100. Prefer active voice. Do not say "Now I'll build to check that it compiles", say "Checking that it compiles", for example. You may use "-ing" verbs despite what ASD-STE100 says.
 
+## Git
+
+Before you make code changes, pull the current branch. If its PR is already merged or its remote branch is gone, branch again from the base branch.
+
 ## Credentials
 
 In CI workflows, scope secrets to the step that needs them, never the whole job.
