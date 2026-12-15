@@ -12,6 +12,7 @@ for monitor in $(aerospace list-monitors | awk '{print $1}'); do
             background.corner_radius=5 \
             background.height=20 \
             background.drawing=off \
+            icon.drawing=off \
             label="$sid" \
             click_script="aerospace workspace $sid" \
             script="$CONFIG_DIR/plugins/aerospace.sh $sid"
