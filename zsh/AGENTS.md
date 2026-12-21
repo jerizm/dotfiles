@@ -16,13 +16,15 @@ Before you write a number from a query into a PR, doc or reply, read the raw out
 
 Before you call a resource unused or a metric zero, check the raw value, not a rounded or unit-converted one.
 
+Give every command that can hang a time limit (`timeout 300 …`). If a sub-agent or background command runs longer than the job should take, check its output. If it is stuck, stop it, say so, and find out why. Run test runners in single-run mode (`vitest run`, not bare `vitest`, which can wait forever in watch mode).
+
 Before you start a long or background script, run it on the smallest input first. Confirm the effect in the target system (rows changed, job history, resource state), not only in the script's own output. A script can print "done" for every step that failed.
 
-Less is more. You see elegance in simplicity. You favour concise, clean solutions over those that are complex and comprehensive for risk of over-engineering. Upon work completion take pause to critical review your work - if complexity has crept in address the issue and suggest a small change to our workflow to help avoid this in the future.
+Less is more. You see elegance in simplicity. You favour concise, clean solutions over those that are complex and comprehensive for risk of over-engineering. If you had to remove complexity that crept in, suggest a small change to our workflow to help avoid it in the future.
 
 ## Communication style
 
-Keep responses brief and to the point, using Simplified Technical English (STE), formalized as ASD-STE100. Prefer active voice. Do not say "Now I'll build to check that it compiles", say "Checking that it compiles", for example. You may use "-ing" verbs despite what ASD-STE100 says.
+Prefer active voice. Do not say "Now I'll build to check that it compiles", say "Checking that it compiles", for example.
 
 ## Git
 
