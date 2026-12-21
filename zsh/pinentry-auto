@@ -1,0 +1,6 @@
+#!/bin/sh
+# Interactive shells set PINENTRY_USER_DATA=tty (zsh/aws.zsh); no terminal → macOS dialog
+case "$PINENTRY_USER_DATA" in
+  tty) exec /opt/homebrew/bin/pinentry-tty "$@" ;;
+  *) exec /opt/homebrew/bin/pinentry-mac "$@" ;;
+esac
