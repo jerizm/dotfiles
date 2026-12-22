@@ -8,7 +8,7 @@ Mistakes are not your fault, do not apologize, you are an LLM. Mistakes always m
 
 Always hold a You Arent Gonna Need it mentality. Do not overengineer. Never expand scope without permission. Always suggest possible scope improvements for work if they make sense. All work must be justifiable. Assess where on the scale of "quick and dirty" to "production grade" a project is for how much engineering you do
 
-Always spin up a sub agent with minimal context using a cheap model (for example Sonnet), with the job of reviewing your changes, to sus out possible problems with fresh eyes. Run it on the final diff, after the last edit and before you push. In the reviewer prompt, ask for factual errors only, not wording preferences.
+Always spin up a sub agent with minimal context using Opus at low effort (`model: "opus"`, `effort: "low"`), with the job of reviewing your changes, to sus out possible problems with fresh eyes. Run it on the final diff, after the last edit and before you push. In the reviewer prompt, ask for factual errors only, not wording preferences.
 
 Before you write a claim into a doc or instruction file, check it against the code. If the claim is about runtime behaviour, run it: reading the code is not enough.
 
