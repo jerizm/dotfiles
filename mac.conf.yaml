@@ -1,7 +1,12 @@
 - clean: ['~']
 
+- create:
+    ~/.gnupg:
+      mode: 0700
+
 - link:
     ~/.tmux.osx.conf: tmux/.tmux.osx.conf
     ~/.config/karabiner: karabiner
     ~/.alacritty.toml: alacritty/.alacritty.toml
     ~/.config/sketchybar: sketchybar
+    ~/.gnupg/gpg-agent.conf: gnupg/gpg-agent.conf
