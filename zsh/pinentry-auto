@@ -1,5 +1,6 @@
 #!/bin/sh
-# Interactive shells set PINENTRY_USER_DATA=tty (zsh/aws.zsh); no terminal → macOS dialog
+# tty → ask in the terminal, anything else → macOS dialog. zsh/aws.zsh sets this for interactive zsh only.
+# Callers that leave it unset (Alfred, launchd) get gpg-agent's own env: zsh/aws.zsh starts the agent with mac
 case "$PINENTRY_USER_DATA" in
   tty) exec /opt/homebrew/bin/pinentry-tty "$@" ;;
   *) exec /opt/homebrew/bin/pinentry-mac "$@" ;;
