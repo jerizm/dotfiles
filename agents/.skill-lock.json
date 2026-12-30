@@ -121,14 +121,14 @@
       "updatedAt": "2026-12-21T22:10:45.105Z"
     },
     "find-skills": {
-      "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
       "installedAt": "2026-11-22T19:25:26.541Z",
-      "skillFolderHash": "0608b9862f6392aae590a5c5fc936dd76c7206ad",
+      "skillFolderHash": "63e2824d113ce6d6a6a0786200260a30d23aada8",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-12-21T22:09:25.386Z"
+      "updatedAt": "2026-12-29T11:55:09.152Z"
     },
     "herdr": {
       "commit": "e8d7d9705a7a2c89cef4dd42079379f05685af87",
@@ -291,14 +291,14 @@
       "updatedAt": "2026-12-21T22:10:45.191Z"
     },
     "poteto-mode": {
-      "commit": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
+      "commit": "dc8edf6e5e0dcff3bfd5ab6e4390916df0ad0c44",
       "installedAt": "2026-12-21T22:10:45.204Z",
-      "skillFolderHash": "337367a558b40c74bbb25d966cfb9b2b6cba567d",
+      "skillFolderHash": "e7b0c6e7c4e4e384c07171f00b239dcf2e23121b",
       "skillPath": "skills/poteto-mode/SKILL.md",
       "source": "backnotprop/pstack",
       "sourceType": "github",
       "sourceUrl": "https://github.com/backnotprop/pstack.git",
-      "updatedAt": "2026-12-21T22:10:45.204Z"
+      "updatedAt": "2026-12-30T12:49:32.770Z"
     },
     "principle-attack-the-premise": {
       "commit": "8dc8b6a4d148e04599f0f09ea5043e7a8f87a343",
