@@ -18,6 +18,6 @@ jq -r '.skills | to_entries | group_by(.value.source)[] | "\(.[0].value.source) 
 
 claude plugin marketplace add anthropics/claude-plugins-official
 claude plugin marketplace add DietrichGebert/ponytail
-for p in ponytail@ponytail typescript-lsp@claude-plugins-official swift-lsp@claude-plugins-official rust-analyzer-lsp@claude-plugins-official; do
+for p in ponytail@ponytail typescript-lsp@claude-plugins-official; do
     claude plugin install "$p"
 done
